@@ -1,5 +1,6 @@
 <!-- [![Sir Dacs' Wakatime](https://wakatime.com/badge/user/7e249b19-7046-482d-b786-ac619dcf951d.svg)](https://wakatime.com/@7e249b19-7046-482d-b786-ac619dcf951d) &emsp; -->
 
+[![committers.top badge](https://user-badge.committers.top/philippines/devDacs.svg)][7] &emsp;
 [![Profile Views](https://komarev.com/ghpvc/?username=devDacs)][1] &emsp;
 [![Followers](https://img.shields.io/github/followers/devDacs)][2] &emsp;
 [![Stars](https://img.shields.io/github/stars/devDacs)][3]
@@ -28,4 +29,5 @@
 [4]: https://github.com/lowlighter/metrics
 [5]: https://github.com/stats-organization/github-readme-stats-action
 [6]: https://git.io/streak-stats
+[7]: https://committers.top/philippines
 
